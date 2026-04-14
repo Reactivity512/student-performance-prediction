@@ -1,9 +1,9 @@
 # 🎓 Student Performance Prediction API
 
-[![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](https://python.org)
+[![Python](https://img.shields.io/badge/Python-3.12%2B-blue)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688)](https://fastapi.tiangolo.com)
 [![Docker](https://img.shields.io/badge/Docker-Ready-2496ED)](https://docker.com)
-[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.5-orange)](https://scikit-learn.org)
+[![scikit-learn](https://img.shields.io/badge/scikit--learn-1.6.1-orange)](https://scikit-learn.org)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 REST API для предсказания успеваемости студентов на основе демографических и социальных факторов. Модель обучена на данных португальских школ и предсказывает финальную оценку (G3) по 20-балльной шкале.
